@@ -4,8 +4,10 @@ description: 'AI for construction contracts works when the team and the AI share
 seoTitle: 'AI for Construction Contracts: 1 Room, Not 4 Inboxes'
 seoDescription: 'AI for construction contracts: how our team and the AI take trade quotes to a signed CCDC contract in 1 shared room, with a person checking every stage.'
 pubDate: 2026-12-02
+youtubeId: 'KYRYUgW_yYk'
+videoUploadDate: 2026-12-02
 keyword: 'ai for construction contracts'
-draft: true
+draft: false
 ---
 
 *This is the 2:35 video behind the post. It's use case 1 of a series: one real job we run in a shared AI room.*
