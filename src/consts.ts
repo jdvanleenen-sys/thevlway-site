@@ -26,6 +26,7 @@ export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;
 // One-hour paid call (Jeff, 2026-12-10). Swap BOOK_CALL_URL for the real booking page when it exists.
 export const CALL_RATE = '$325 USD';
+export const CALL_PATH = '/call/';
 export const BOOK_CALL_URL = `mailto:${CONTACT_EMAIL}?subject=CALL`;
 export const OWNER_AUTHORITY =
   "I have been a teacher for over 24 years. Today I am an executive at a home building company, where I build the AI workflows and tools our staff use and have started teaching them AI. I am one of Jake Van Clief's 7 Masters of ICM and have won three ICM competitions.";
@@ -37,6 +38,7 @@ export const NAV_LINKS = [
   { href: '/teams/', label: 'Teams' },
   { href: '/blog/', label: 'Blog' },
   { href: '/about/', label: 'About' },
+  { href: '/call/', label: 'Book a call' },
 ] as const;
 
 interface DoorLink {
