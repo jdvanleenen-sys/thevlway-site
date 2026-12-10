@@ -33,7 +33,7 @@ Principles. Teams puts a corporation's people together on projects, using templa
 | A team's place | shared room |
 | Where people talk | chat |
 | What you bring | weekly task ("job" means the customer's job) |
-| ICM, on first use | a way of setting up folders and notes that show AI where to look |
+| ICM, on first use | a way of setting up folders and files that show AI where to look (was "notes" until 2026-11-24) |
 
 Room stays only in lesson names and the shop scenes on the home page.
 

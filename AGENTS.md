@@ -31,5 +31,12 @@ behind every video. Owner facts (site, blog home) live in that line's `_config/m
 3. Branch, commit, merge to `main`, push. The workflow deploys; the sitemap and feed update themselves.
 
 ## Copy rules
-Page copy follows `_business-plan/doctrine.md` lead order. No em dashes, numbers as digits,
-no emojis, specific CTAs.
+Page copy follows `_business-plan/doctrine.md` lead order. No em dashes, numbers as words in a sentence
+(digits only for prices, data and step, week or session labels; `scripts/check-site-clarity.mjs`
+check 37), no emojis, specific CTAs. Prices live only in `src/consts.ts`: Learners is $97 USD a
+month, Teams is $30 USD per seat a month (Jeff, 2026-11-24).
+
+## Names and prices come from the build
+Leg names, prices and what is never said live in `C:\GitHub\ai-the-vl-way\_shared\facts.md`. `src/consts.ts` mirrors it;
+change facts.md first. Leg 1 is **AI the vL Way for Learners** (said in full once per page, then Learners),
+Leg 2 is **AI the vL Way for Teams** (Jeff, 2026-11-29). The `/edubaware/` URL stays.

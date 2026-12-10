@@ -50,6 +50,8 @@ Your AI works the same way. Whatever it reads first, it tends to trust. So the f
 
 I use Claude Code for this. Claude Code is the AI assistant I work with, and it works right inside my folders. Anthropic makes it, and its own guide says the same thing. Give it the documents. Tell it to answer only from them ([Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations)).
 
+Skills work the same way. When I [load a skill into an AI workspace](/blog/load-a-skill-into-an-ai-workspace/), the workspace notes send the AI to the start-here folder first.
+
 ## Step 2: Send a helper into the mess
 
 Some folders are a pile and always will be. Job paperwork is like that.
