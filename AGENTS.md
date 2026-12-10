@@ -33,7 +33,7 @@ behind every video. Owner facts (site, blog home) live in that line's `_config/m
 ## Copy rules
 Page copy follows `_business-plan/doctrine.md` lead order. No em dashes, numbers as words in a sentence
 (digits only for prices, data and step, week or session labels; `scripts/check-site-clarity.mjs`
-check 37), no emojis, specific CTAs. Prices live only in `src/consts.ts`: the school is $97 USD a
+check 37), no emojis, specific CTAs. Prices live only in `src/consts.ts`: Learners is $97 USD a
 month, Teams is $30 USD per seat a month (Jeff, 2026-11-24).
 
 ## Names and prices come from the build
