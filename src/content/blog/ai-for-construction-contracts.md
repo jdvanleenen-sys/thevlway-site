@@ -30,6 +30,8 @@ So we moved the whole job into 1 room in EdubaWare. EdubaWare is a website where
 
 Nobody emails a file. Nobody asks which version is the latest.
 
+A room can learn new jobs too. Here's [how to load a skill into an AI workspace](/blog/load-a-skill-into-an-ai-workspace/), sent as 1 zip file.
+
 ## Step 2: Let the folder run it
 
 The room's folder holds the job in 7 stages, in order:
