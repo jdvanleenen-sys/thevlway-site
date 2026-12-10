@@ -12,7 +12,7 @@ export const EDUBAWARE_FAQ = [
   },
   {
     q: 'Can I try it before I pay?',
-    a: `Every lesson is in the paid seat, and your first payment is covered: email me within ${EDUBAWARE_REFUND_DAYS} days and I refund it in full. If you want the method first, Jake Van Clief teaches it free in Clief Notes.`,
+    a: `Every lesson is in the paid seat, and your first payment is refundable: email me within ${EDUBAWARE_REFUND_DAYS} days and I refund it in full. If you want the method first, Jake Van Clief teaches it free in Clief Notes.`,
   },
   {
     q: 'Are all the lessons ready?',
