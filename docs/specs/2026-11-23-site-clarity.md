@@ -10,6 +10,7 @@ Principles. Teams puts a corporation's people together on projects, using templa
 ## Decisions from Jeff
 - Many people can work in the same chat at the same time. This is the main advantage.
 - Rebuilt against the capstone on 2026-11-23: the free door is Clief Notes through the affiliate link. The two free lessons are a way to try the school.
+- 2026-12-10 (Jeff): no free tier. Every lesson is in the paid seat; Clief Notes stays the free door to the method, and the seven-day refund is the way to try it. This replaces the free-lessons half of fix 3 and all of fix 4; the Clief Notes free door in fix 3 still holds (check 3). Check 4 now guards no free lessons.
 - The site carries the approved audience, the approved outcome and the team-room ask.
 
 ## The 11 fixes

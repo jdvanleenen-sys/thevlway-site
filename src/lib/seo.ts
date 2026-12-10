@@ -8,8 +8,9 @@ export type Schema = Record<string, unknown>;
 const MAX_TITLE_LENGTH = 60;
 export const DEFAULT_SHARE_IMAGE = '/og/default.png';
 export const DEFAULT_SHARE_ALT = `${SITE_NAME}: AI for the office work behind the job`;
-export const EDUBAWARE_SHARE_IMAGE = '/og/edubaware.png';
-export const EDUBAWARE_SHARE_ALT = 'ICM Principles by Jake Van Clief. Try it free. Build it with me.';
+// The old /og/edubaware.png advertised the free lessons; the page uses the default image until a new one is made.
+export const EDUBAWARE_SHARE_IMAGE = DEFAULT_SHARE_IMAGE;
+export const EDUBAWARE_SHARE_ALT = DEFAULT_SHARE_ALT;
 
 /** Adds the site name only when the full title still fits in a Google result. */
 export function buildPageTitle(title?: string): string {

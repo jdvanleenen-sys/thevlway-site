@@ -15,6 +15,13 @@ const parts = [
   { name: 'Ongoing help', price: QUOTED, line: 'I can join your team\'s work from time to time, when they need a teacher.' },
 ];
 
+const starters = [
+  { name: 'Use the Room', line: 'Each person finds their way around the shared room and teaches the AI the team\'s rules.' },
+  { name: 'Run a Room', line: 'Plan a shared room for a group working on one job together.' },
+];
+
+const STARTER_STATUS = 'Built and loaded on EdubaWare. Included in every seat.';
+
 const BUILT_STATUS = 'Built and loaded on EdubaWare. Shown so far on made-up data.';
 
 const templates = [
@@ -27,7 +34,7 @@ const builds = [
   {
     name: 'SOPs',
     line: 'Standard operating procedures your team can ask about while they do the job.',
-    status: 'An idea today. We would build your first SOP together.',
+    status: 'Not ready yet. We would build your first SOP together.',
   },
   {
     name: 'A knowledge graph',
@@ -46,6 +53,19 @@ const builds = [
           <h3>{index + 1}. {part.name}</h3>
           <p class="fee">{part.price}</p>
           <p>{part.line}</p>
+        </article>
+      ))
+    }
+  </div>
+
+  <h2 class="builds-title">Getting your people started</h2>
+  <div class="builds">
+    {
+      starters.map((starter) => (
+        <article class="teams-card depth-box">
+          <h3>{starter.name}</h3>
+          <p>{starter.line}</p>
+          <p class="status">{STARTER_STATUS}</p>
         </article>
       ))
     }

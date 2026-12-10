@@ -9,7 +9,7 @@ import EdubaPaths from '../components/EdubaPaths.astro';
 import EdubaProblem from '../components/EdubaProblem.astro';
 import EdubaTerms from '../components/EdubaTerms.astro';
 import EdubaWeek from '../components/EdubaWeek.astro';
-import { EDUBAWARE_FOUNDING_SEATS, EDUBAWARE_FOUNDING_SEATS_START, EDUBAWARE_PRICE, EDUBAWARE_PRICE_AMOUNT, OWNER_NAME, SITE_NAME } from '../consts';
+import { EDUBAWARE_FOUNDING_SEATS_START, EDUBAWARE_PRICE, EDUBAWARE_PRICE_AMOUNT, OWNER_NAME, SITE_NAME } from '../consts';
 import { EDUBAWARE_FAQ } from '../lib/edubaFaq';
 import { EDUBAWARE_SHARE_ALT, EDUBAWARE_SHARE_IMAGE, faqSchema } from '../lib/seo';
 
@@ -20,17 +20,10 @@ const school = {
   '@id': `${pageUrl}#school`,
   name: `${SITE_NAME} for Learners on EdubaWare`,
   serviceType: 'AI training on your own weekly office job',
-  description: 'Learn ICM Principles by Jake Van Clief on one real weekly task, free with an AI coach or with a teacher in the same chat.',
+  description: 'Learn ICM Principles by Jake Van Clief on one real weekly task, with an AI coach and a teacher in the same chat.',
   url: pageUrl,
   provider: { '@id': `${siteUrl}#org` },
   offers: [
-    {
-      '@type': 'Offer',
-      name: 'Try it free',
-      price: '0',
-      priceCurrency: 'USD',
-      url: pageUrl,
-    },
     {
       '@type': 'Offer',
       name: 'Build it with me: founding seat',
@@ -50,7 +43,7 @@ const school = {
 
 <Base
   title="Learn ICM With a Teacher in Your Chat"
-  description={`Bring one weekly task. Try two free lessons, or build it with ${OWNER_NAME} in the same chat. ${EDUBAWARE_FOUNDING_SEATS_START} founding seats at ${EDUBAWARE_PRICE} a month.`}
+  description={`Bring one weekly task and build it with ${OWNER_NAME} and an AI coach in the same chat. ${EDUBAWARE_FOUNDING_SEATS_START} founding seats at ${EDUBAWARE_PRICE} a month.`}
   image={EDUBAWARE_SHARE_IMAGE}
   imageAlt={EDUBAWARE_SHARE_ALT}
   schema={[school, faqSchema(pageUrl, EDUBAWARE_FAQ)]}

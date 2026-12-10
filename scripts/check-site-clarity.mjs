@@ -57,7 +57,7 @@ check(3, 'First button on home is the Clief Notes free door', ['home'].filter(()
   const first = pages.home.main.match(/<a\s[^>]*class="[^"]*button[^"]*"[^>]*>/)?.[0] ?? '';
   return !(first.includes('skool.com/cliefnotes') && first.includes('sponsored'));
 }));
-check(4, 'Free offer says Jeff joins with a paid seat', ['edubaware'].filter(() => !/Free lessons are with the AI coach/.test(pages.edubaware.text)));
+check(4, 'No free lessons offered: every lesson is in the paid seat (Jeff, 2026-12-10)', allFiles.filter((file) => /free lessons|Start the free|word FREE|Try it free|subject=FREE/i.test(readFileSync(file, 'utf8'))));
 check(5, 'Home says the last three lessons are being finished', ['home'].filter(() => !/last three lessons/i.test(pages.home.text)));
 check(6, 'Paid offer states five founding seats', failing(['home', 'edubaware', 'about'], (p) => /five founding seats/i.test(p.text)).concat(
   postFiles.filter((file) => !/five founding seats/i.test(visibleText(mainHtml(readFileSync(file, 'utf8')))))));
