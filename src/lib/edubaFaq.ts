@@ -15,7 +15,7 @@ export const EDUBAWARE_FAQ = [
     a: 'Start free if you are still working out what this is. Take a founding seat if you have a weekly task and want to build it with me while I finish the last three lessons.',
   },
   {
-    q: 'Is the school finished?',
+    q: 'Are all the lessons ready?',
     a: `Not yet. The first lessons are ready, and I finish the last three with the first group. That is why this is the founding price, ${EDUBAWARE_PRICE} a month, locked for as long as you stay subscribed. The price will rise for later members.`,
   },
   {
@@ -24,7 +24,7 @@ export const EDUBAWARE_FAQ = [
   },
   {
     q: 'How much of your time do I get?',
-    a: `This is a school, not private coaching. The AI coach is there whenever you work. I read your work, give you one fix each week and join your chat when you need a person. That is why I am keeping it to ${EDUBAWARE_FOUNDING_SEATS} founding seats.`,
+    a: `This is a course with a teacher, not private coaching. The AI coach is there whenever you work. I read your work, give you one fix each week and join your chat when you need a person. That is why I am keeping it to ${EDUBAWARE_FOUNDING_SEATS} founding seats.`,
   },
   {
     q: 'Can I learn with someone else?',

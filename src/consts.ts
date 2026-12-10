@@ -18,7 +18,7 @@ export const EDUBAWARE_PAGE_URL = 'https://thevlway.com/edubaware/';
 export const CLIEF_NOTES_AFFILIATE_URL =
   'https://www.skool.com/cliefnotes/about?ref=9b87167cad844357b07892d1da8b1c51';
 export const CLIEF_NOTES_DISCLOSURE = "I'm a Clief Notes affiliate and earn a commission if you upgrade.";
-// The school and Teams are separate offers with separate prices.
+// Learners and Teams are separate offers with separate prices. Names and prices mirror C:\GitHub\ai-the-vl-way\_shared\facts.md.
 export const EDUBAWARE_PRICE = '$97 USD';
 export const EDUBAWARE_PRICE_AMOUNT = '97';
 export const TEAMS_PRICE = '$30 USD';
@@ -45,6 +45,6 @@ interface DoorLink {
 
 // The 2 doors in the shared menu and footer.
 export const DOOR_LINKS: readonly DoorLink[] = [
-  { href: '/edubaware/', label: 'EdubaWare school' },
+  { href: '/edubaware/', label: 'Learners' },
   { href: CLIEF_NOTES_AFFILIATE_URL, label: 'Clief Notes (affiliate link)', rel: 'sponsored' },
 ];

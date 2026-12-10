@@ -1,8 +1,8 @@
 ---
 title: 'How to Load a Skill Into an AI Workspace: 1 Zip, Not a Folder'
-description: 'How to load a skill into an AI workspace: send the skill as 1 zip file, not a folder. A plain upload lost its subfolders. The zip built a slide deck.'
+description: 'How to load a skill into an AI workspace: send the skill as one zip file, not a folder. A plain upload lost its subfolders. The zip built a slide deck.'
 seoTitle: 'Load a Skill Into an AI Workspace: 1 Zip, Not a Folder'
-seoDescription: 'How to load a skill into an AI workspace in 4 steps. A plain folder upload lost the subfolders and the AI would not run it. 1 zip file fixed it.'
+seoDescription: 'How to load a skill into an AI workspace in four steps. A plain folder upload lost the subfolders and the AI would not run it. One zip file fixed it.'
 pubDate: 2026-12-09
 youtubeId: 'YXtVFx5u8Sg'
 videoUploadDate: 2026-12-09
@@ -84,6 +84,6 @@ Pick one skill you'd want your AI to use every week. Zip it into one file. Attac
 
 If you're new to folders like this, [start here](/start-here/). The method behind it is ICM, Interpretable Context Methodology, by Jake Van Clief and David McDermott ([arXiv](https://arxiv.org/abs/2603.16021)).
 
-Want help with this? See the [2 ways to start](#start) below.
+Want help with this? See the [two ways to start](#start) below.
 
 I'm in Your Corner. Now, Go Own It.

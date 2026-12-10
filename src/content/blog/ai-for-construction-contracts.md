@@ -1,8 +1,8 @@
 ---
 title: 'AI for Construction Contracts: 1 Room Instead of 4 Inboxes'
-description: 'AI for construction contracts works when the team and the AI share 1 copy in 1 room. Here is how we run trade quotes to a signed CCDC contract.'
+description: 'AI for construction contracts works when the team and the AI share one copy in one room. Here is how we run trade quotes to a signed CCDC contract.'
 seoTitle: 'AI for Construction Contracts: 1 Room, Not 4 Inboxes'
-seoDescription: 'AI for construction contracts: how our team and the AI take trade quotes to a signed CCDC contract in 1 shared room, with a person checking every stage.'
+seoDescription: 'AI for construction contracts: how our team and the AI take trade quotes to a signed CCDC contract in one shared room, with a person checking every stage.'
 pubDate: 2026-12-02
 youtubeId: 'KYRYUgW_yYk'
 videoUploadDate: 2026-12-02
@@ -66,6 +66,6 @@ The screens in the video are a dry run on a real package, with names and prices 
 
 Pick the one job your team passes back and forth by email. Write down who works on it and what a person checks before it moves on. That list is your first room.
 
-Want help with this? See the [2 ways to start](#start) below.
+Want help with this? See the [two ways to start](#start) below.
 
 I'm in Your Corner. Now, Go Own It.
