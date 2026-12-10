@@ -10,31 +10,31 @@ keyword: 'ai for construction contracts'
 draft: false
 ---
 
-*This is the 2:35 video behind the post. It's use case 1 of a series: one real job we run in a shared AI room.*
+*This is the 2:35 video behind the post. It's the first use case in a series: one real job we run in a shared AI room.*
 
 AI for construction contracts doesn't start with a smarter AI. It starts with one copy of the contract.
 
 Here's how it used to go for us. Can you email me that? Download it. Change it. Forget to forward it. Then someone asks about a clause, and we all go digging for the latest copy.
 
-Our trade contract lived in 4 inboxes, and nobody knew which copy was right. The 4 is made up for the story. The digging isn't.
+Our trade contract lived in four inboxes, and nobody knew which copy was right. The number four is made up for the story. The digging isn't.
 
 ## The popular fix that doesn't help
 
 The popular fix is giving everyone their own AI chat. That's just more silos. Your work, your download, your send.
 
-Each person's AI only knows what that person pasted in. So now there are 4 copies and 4 chats.
+Each person's AI only knows what that person pasted in. So now there are four copies and four chats.
 
-## Step 1: Put the job in 1 room
+## Step 1: Put the job in one room
 
-So we moved the whole job into 1 room in EdubaWare. EdubaWare is a website where a team and the AI share 1 chat and 1 folder. Everyone on the contract works in the same room, on the same copy.
+So we moved the whole job into one room in EdubaWare. EdubaWare is a website where a team and the AI share one chat and one folder. Everyone on the contract works in the same room, on the same copy.
 
 Nobody emails a file. Nobody asks which version is the latest.
 
-A room can learn new jobs too. Here's [how to load a skill into an AI workspace](/blog/load-a-skill-into-an-ai-workspace/), sent as 1 zip file.
+A room can learn new jobs too. Here's [how to load a skill into an AI workspace](/blog/load-a-skill-into-an-ai-workspace/), sent as one zip file.
 
 ## Step 2: Let the folder run it
 
-The room's folder holds the job in 7 stages, in order:
+The room's folder holds the job in seven stages, in order:
 
 1. **Quotes in.** You attach the quotes. The AI turns each one into a table of lines, and a script re-adds every line and total.
 2. **Check quotes.** The AI compares each quote with our scope of work library and lists what it covers, misses and qualifies.
@@ -52,13 +52,13 @@ And one rule sits above all of it, right in the room's quick start: the AI never
 
 Two of us work in the room. My partner can own the scope while I own the contract terms. Need an edit? Ask in the chat, and it's made in the file, where we can both see it.
 
-There's one catch. If 2 people save the same file at once, the last save wins and nobody is told. So the folder has a pen. Before you edit, you put your name on it. If someone else's name is there, you wait.
+There's one catch. If two people save the same file at once, the last save wins and nobody is told. So the folder has a pen. Before you edit, you put your name on it. If someone else's name is there, you wait.
 
 It's the same as a set of drawings on site. Everybody can read them. One person marks them up at a time.
 
 ## What changed
 
-1 copy, and 2 people in it. No email in between. The AI does the reading, the adding and the first drafts. We do the picking, the approving and the signing.
+One copy, and two people in it. No email in between. The AI does the reading, the adding and the first drafts. We do the picking, the approving and the signing.
 
 The screens in the video are a dry run on a real package, with names and prices cropped out.
 
