@@ -1,0 +1,120 @@
+---
+import Base from '../layouts/Base.astro';
+import {
+  BOOK_CALL_URL,
+  CALL_RATE,
+  CONTACT_EMAIL,
+  EDUBAWARE_PAGE_URL,
+  OWNER_AUTHORITY,
+  OWNER_NAME,
+  TEAMS_PATH,
+} from '../consts';
+
+// Every claim here must already be approved for public use (rate and booking: Jeff, 2026-12-10).
+const bring = [
+  'The one job that keeps getting lost or redone.',
+  'Who works on it, and what each person hands to the next.',
+  'What a person checks before it moves on.',
+];
+
+const cover = [
+  'We walk through that one job together.',
+  'I tell you whether a shared room, a seat for yourself or something else fits.',
+  'If you want me to build something, I tell you what I would need to quote it.',
+];
+---
+
+<Base
+  title="Book a One-Hour Call"
+  description={`Bring one job that keeps getting lost. A one-hour call with ${OWNER_NAME} is ${CALL_RATE}.`}
+>
+  <div class="container call">
+    <header class="head">
+      <p class="eyebrow">{CALL_RATE} for one hour</p>
+      <h1>Book a one-hour call with me</h1>
+      <p class="lede">
+        Bring one job your business keeps losing between people, inboxes or chats. In one hour we look at it
+        together, and I tell you what I would do about it.
+      </p>
+      <a class="button button-edubaware door-button" href={BOOK_CALL_URL}>Book a one-hour call</a>
+      <p class="small">Email the word CALL to {CONTACT_EMAIL} to book it.</p>
+    </header>
+
+    <div class="columns">
+      <section class="panel depth-box">
+        <h2>Bring this</h2>
+        <ul>{bring.map((item) => <li>{item}</li>)}</ul>
+      </section>
+      <section class="panel depth-box">
+        <h2>In the hour</h2>
+        <ul>{cover.map((item) => <li>{item}</li>)}</ul>
+      </section>
+    </div>
+
+    <section class="who">
+      <h2>Who you talk to</h2>
+      <p>{OWNER_AUTHORITY}</p>
+    </section>
+
+    <p class="terms">
+      Buying seats for a company? <a href={TEAMS_PATH}>See AI the vL Way for Teams</a>. Learning on your own?
+      <a href={EDUBAWARE_PAGE_URL}>See AI the vL Way for Learners</a>.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .call {
+    padding-top: var(--space-7);
+    padding-bottom: var(--space-7);
+  }
+
+  .head {
+    max-width: 42em;
+    margin-bottom: var(--space-6);
+  }
+
+  .small {
+    margin-top: var(--space-2);
+    font-size: 0.95rem;
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+
+  .panel {
+    min-width: 0;
+    padding: var(--space-4);
+    background: var(--white);
+    border: 2px solid var(--navy);
+    border-top: 6px solid var(--edubaware);
+  }
+
+  .panel h2 {
+    color: var(--edubaware);
+  }
+
+  .panel ul {
+    margin: 0;
+    padding-left: var(--space-5);
+  }
+
+  .panel li {
+    margin-bottom: var(--space-2);
+  }
+
+  .who {
+    max-width: 42em;
+    margin-bottom: var(--space-5);
+  }
+
+  @media (max-width: 860px) {
+    .columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
