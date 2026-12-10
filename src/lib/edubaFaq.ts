@@ -11,8 +11,8 @@ export const EDUBAWARE_FAQ = [
     a: 'Videos can teach you the method. You pay me to look at your own work, sit in the same chat and give you one fix each week.',
   },
   {
-    q: 'Should I start free or take a founding seat?',
-    a: 'Start free if you are still working out what this is. Take a founding seat if you have a weekly task and want to build it with me while I finish the last three lessons.',
+    q: 'Can I try it before I pay?',
+    a: `Every lesson is in the paid seat, and your first payment is covered: email me within ${EDUBAWARE_REFUND_DAYS} days and I refund it in full. If you want the method first, Jake Van Clief teaches it free in Clief Notes.`,
   },
   {
     q: 'Are all the lessons ready?',

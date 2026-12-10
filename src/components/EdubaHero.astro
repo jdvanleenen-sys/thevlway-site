@@ -1,13 +1,14 @@
 ---
 import ShopScene from './ShopScene.astro';
+import AffiliateLink from './AffiliateLink.astro';
 import {
   ICM_PLAIN,
   CONTACT_EMAIL,
   EDUBAWARE_FOUNDING_SEATS,
   EDUBAWARE_FOUNDING_SEATS_START,
-  EDUBAWARE_FREE_URL,
   EDUBAWARE_INVITE_URL,
   EDUBAWARE_PRICE,
+  EDUBAWARE_REFUND_DAYS,
   OWNER_NAME,
 } from '../consts';
 ---
@@ -33,18 +34,17 @@ import {
   </div>
   <div class="doors">
     <article class="door depth-box">
-      <p class="door-name">Try it</p>
+      <p class="door-name">Learn the method</p>
       <p class="price">Free</p>
-      <p class="note">Two short lessons on your own weekly task. Free lessons are with the AI coach. A founding seat adds me to your chat.</p>
-      <a class="button button-edubaware door-button invite" href={EDUBAWARE_FREE_URL}>Start the free lessons</a>
-      <p class="small">Send the word FREE to {CONTACT_EMAIL}.</p>
+      <p class="note">Jake Van Clief teaches the ICM Principles in Clief Notes, his free AI community on Skool. My lessons are all in the paid seat.</p>
+      <AffiliateLink compact edubawareColor />
     </article>
     <article class="door depth-box">
       <p class="door-name">Build it with me</p>
       <p class="price">{EDUBAWARE_PRICE}</p>
       <p class="note">
         Per person, per month. {EDUBAWARE_FOUNDING_SEATS_START} founding seats. Cancel any time. The first
-        two lessons are open. I finish the last three with the first group.
+        two lessons are open. I finish the last three with the first group. Full refund within {EDUBAWARE_REFUND_DAYS} days of your first payment.
       </p>
       <a class="button button-edubaware door-button invite" href={EDUBAWARE_INVITE_URL}>Ask for a founding seat</a>
       <p class="small">Send the word INVITE to {CONTACT_EMAIL}.</p>
