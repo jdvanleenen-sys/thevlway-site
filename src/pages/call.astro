@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ShopScene from '../components/ShopScene.astro';
 import {
   BOOK_CALL_URL,
   CALL_RATE,
@@ -29,6 +30,7 @@ const cover = [
   description={`Bring one job that keeps getting lost. A one-hour call with ${OWNER_NAME} is ${CALL_RATE}.`}
 >
   <div class="container call">
+    <div class="top">
     <header class="head">
       <p class="eyebrow">{CALL_RATE} for one hour</p>
       <h1>Book a one-hour call with me</h1>
@@ -39,6 +41,13 @@ const cover = [
       <a class="button button-edubaware door-button" href={BOOK_CALL_URL}>Book a one-hour call</a>
       <p class="small">Email the word CALL to {CONTACT_EMAIL} to book it.</p>
     </header>
+    <div class="scene">
+      <ShopScene
+        name="aibench"
+        alt="Jeff at a desk with a laptop and a board of folders, working with Bip and Bit."
+      />
+    </div>
+    </div>
 
     <div class="columns">
       <section class="panel depth-box">
@@ -69,9 +78,21 @@ const cover = [
     padding-bottom: var(--space-7);
   }
 
-  .head {
-    max-width: 42em;
+  .top {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5) var(--space-6);
+    align-items: center;
     margin-bottom: var(--space-6);
+  }
+
+  .head {
+    min-width: 0;
+  }
+
+  .scene {
+    min-width: 0;
+    border: 4px solid var(--edubaware);
   }
 
   .small {
@@ -113,6 +134,7 @@ const cover = [
   }
 
   @media (max-width: 860px) {
+    .top,
     .columns {
       grid-template-columns: minmax(0, 1fr);
     }

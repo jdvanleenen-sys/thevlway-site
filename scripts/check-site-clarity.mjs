@@ -72,7 +72,7 @@ check(9, 'Bottleneck post links four stages to six folders', ['business-bottlene
 }));
 check(10, 'ICM is explained on every main page', failing(coreNames, (p) => p.text.includes(ICM_PLAIN)));
 check(11, 'Exact Masters credit is intact', failing(['edubaware', 'about', 'teams'], (p) => p.text.includes(CREDIT)));
-check(12, 'Teacher credential on home and About', failing(['home', 'about'], (p) => /over 24 years/.test(p.text)));
+check(12, 'Teacher credential on home and About', failing(['home', 'about'], (p) => /over 30 years/.test(p.text)));
 check(13, 'School pages say "weekly task", never "weekly job"', failing(['home', 'edubaware', 'about'], (p) => /weekly task/.test(p.text) && !/weekly job/i.test(p.text)));
 check(14, 'No digit mid-sentence on main pages', coreNames.flatMap((name) => {
   const hits = pages[name].text.match(/\b[a-z]+ [1-9] [a-z]+/g) ?? [];
