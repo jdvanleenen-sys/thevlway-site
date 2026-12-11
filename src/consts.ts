@@ -27,10 +27,10 @@ export const TEAMS_REFUND_DAYS = 'seven';
 export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;
 export const TEAMS_CHECKOUT_URL = 'https://buy.stripe.com/cNi00i3IAavm0aUdAQ8Vi00';
-// One-hour paid call (Jeff, 2026-12-10). Swap BOOK_CALL_URL for the real booking page when it exists.
+// One-hour paid call (Jeff, 2026-12-10). Booked and paid on Cal.com, account thevlway (2026-12-11).
 export const CALL_RATE = '$325 USD';
 export const CALL_PATH = '/call/';
-export const BOOK_CALL_URL = `mailto:${CONTACT_EMAIL}?subject=CALL`;
+export const BOOK_CALL_URL = 'https://cal.com/thevlway/call';
 export const OWNER_AUTHORITY =
   "I have been a teacher for over 30 years. Today I am an executive at a home building company, where I build the AI workflows and tools our staff use and have started teaching them AI. I am one of Jake Van Clief's 7 Masters of ICM and have won three ICM competitions.";
 export const ICM_PAPER_URL = 'https://arxiv.org/abs/2603.16021';
