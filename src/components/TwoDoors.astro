@@ -1,9 +1,12 @@
 ---
 import AffiliateLink from './AffiliateLink.astro';
-import { EDUBAWARE_FOUNDING_SEATS_START, EDUBAWARE_PAGE_URL, EDUBAWARE_PRICE, TEAMS_PATH } from '../consts';
+import { CALL_PATH, CALL_RATE, EDUBAWARE_FOUNDING_SEATS_START, EDUBAWARE_PAGE_URL, EDUBAWARE_PRICE, TEAMS_PATH } from '../consts';
+
+// withCall adds the one-hour call as a third door (home page, Jeff 2026-12-11).
+const { withCall = false } = Astro.props;
 ---
 
-<section class="two-doors" aria-label="Two ways to learn this">
+<section class="two-doors" style={`--doors: ${withCall ? 3 : 2}`} aria-label={withCall ? "Three ways to start" : "Two ways to learn this"}>
   <article class="door depth-box">
     <p class="door-name">Free</p>
     <AffiliateLink fillCard />
@@ -16,13 +19,23 @@ import { EDUBAWARE_FOUNDING_SEATS_START, EDUBAWARE_PAGE_URL, EDUBAWARE_PRICE, TE
     <a class="button button-secondary door-button" href={EDUBAWARE_PAGE_URL}>See AI the vL Way for Learners</a>
   </article>
 
+  {withCall && (
+    <article class="door call depth-box">
+      <p class="door-name">One hour</p>
+      <p>Bring one job your business keeps losing between people, inboxes or chats. We look at it together, and I tell you what I would do about it.</p>
+      <p class="disclosure">{CALL_RATE} for one hour, paid when you book.</p>
+      <a class="button button-secondary door-button" href={CALL_PATH}>Book a one-hour call</a>
+    </article>
+  )}
+
   <p class="teams-line">Running a company? <a href={TEAMS_PATH}>See AI the vL Way for Teams</a>.</p>
 </section>
 
 <style>
   .two-doors {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    /* One column per door. auto-fit kept an empty track because the full-width line below spans them all. */
+    grid-template-columns: repeat(var(--doors, 2), minmax(0, 1fr));
     gap: var(--space-4);
   }
 
@@ -69,8 +82,23 @@ import { EDUBAWARE_FOUNDING_SEATS_START, EDUBAWARE_PAGE_URL, EDUBAWARE_PRICE, TE
     background: var(--edubaware-dark);
   }
 
+  .call {
+    --depth-edge: var(--navy);
+    border-top-color: var(--navy);
+  }
+
+  .call .door-name {
+    color: var(--navy);
+  }
+
   .door .button {
     text-align: center;
+  }
+
+  @media (max-width: 860px) {
+    .two-doors {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   .teams-line {
