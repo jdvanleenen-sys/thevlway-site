@@ -3,9 +3,8 @@ import ShopScene from './ShopScene.astro';
 import AffiliateLink from './AffiliateLink.astro';
 import {
   ICM_PLAIN,
-  CONTACT_EMAIL,
   EDUBAWARE_FOUNDING_SEATS_START,
-  EDUBAWARE_INVITE_URL,
+  EDUBAWARE_CHECKOUT_URL,
   EDUBAWARE_PRICE,
   EDUBAWARE_REFUND_DAYS,
   OWNER_NAME,
@@ -45,8 +44,8 @@ import {
         Per person, per month. {EDUBAWARE_FOUNDING_SEATS_START} founding seats. Cancel any time. Foundations is open
         now. I finish the last three lessons with the first group. Full refund within {EDUBAWARE_REFUND_DAYS} days of your first payment.
       </p>
-      <a class="button button-edubaware door-button invite" href={EDUBAWARE_INVITE_URL}>Ask for a founding seat</a>
-      <p class="small">Send the word INVITE to {CONTACT_EMAIL}.</p>
+      <a class="button button-edubaware door-button invite" href={EDUBAWARE_CHECKOUT_URL}>Get a founding seat</a>
+      <p class="small">Secure checkout on Stripe. Your EdubaWare invitation comes by email after you pay.</p>
     </article>
   </div>
 </section>

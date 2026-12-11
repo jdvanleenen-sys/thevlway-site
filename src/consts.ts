@@ -9,7 +9,8 @@ export const YOUTUBE_URL = 'https://www.youtube.com/@thevLway';
 export const ROBO_INTERN_URL = 'https://claude.ai/code/artifact/52eee8c6-a5c2-401c-a2a0-8630848288ef';
 
 export const CONTACT_EMAIL = 'contact@thevlway.com';
-export const EDUBAWARE_INVITE_URL = `mailto:${CONTACT_EMAIL}?subject=INVITE`;
+// Stripe payment links on Jeff's Stripe account "AI the vL Way - Edubaware" (checked live 2026-12-11).
+export const EDUBAWARE_CHECKOUT_URL = 'https://buy.stripe.com/00w8wO1AsdHyf5O9kA8Vi01';
 export const EDUBAWARE_FOUNDING_SEATS = 'five';
 export const EDUBAWARE_FOUNDING_SEATS_START = 'Five';
 export const EDUBAWARE_PAGE_URL = 'https://thevlway.com/edubaware/';
@@ -22,8 +23,10 @@ export const EDUBAWARE_PRICE = '$97 USD';
 export const EDUBAWARE_PRICE_AMOUNT = '97';
 export const TEAMS_PRICE = '$30 USD';
 export const EDUBAWARE_REFUND_DAYS = 'seven';
+export const TEAMS_REFUND_DAYS = 'seven';
 export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;
+export const TEAMS_CHECKOUT_URL = 'https://buy.stripe.com/cNi00i3IAavm0aUdAQ8Vi00';
 // One-hour paid call (Jeff, 2026-12-10). Swap BOOK_CALL_URL for the real booking page when it exists.
 export const CALL_RATE = '$325 USD';
 export const CALL_PATH = '/call/';

@@ -1,10 +1,10 @@
 ---
-import { CALL_PATH, CALL_RATE, CONTACT_EMAIL, TEAMS_PRICE, TEAMS_EMAIL_URL } from '../consts';
+import { CALL_PATH, CALL_RATE, CONTACT_EMAIL, TEAMS_CHECKOUT_URL, TEAMS_PRICE, TEAMS_EMAIL_URL, TEAMS_REFUND_DAYS } from '../consts';
 
 const steps = [
-  `Email ${CONTACT_EMAIL} with the word TEAMS and the job that keeps getting lost.`,
-  'We talk through that one job, and I tell you if a shared room fits.',
-  'If it fits, I quote any custom setup or new template, then set up your seats in EdubaWare.',
+  'Buy your seats on Stripe. Choose one seat for each person who will work in the room.',
+  'After you pay, I email you for each person\'s email address and the job that keeps getting lost. Then I send each person an EdubaWare invitation.',
+  'We set up a shared room for that job. Any custom setup or new template is quoted before I build it.',
 ];
 ---
 
@@ -12,12 +12,11 @@ const steps = [
   <div class="container">
     <h2>Start with one job</h2>
     <ol class="depth-box">{steps.map((step) => <li>{step}</li>)}</ol>
-    <a class="button button-edubaware door-button" href={TEAMS_EMAIL_URL}>Email Jeff about my team</a>
+    <a class="button button-edubaware door-button" href={TEAMS_CHECKOUT_URL}>Buy Teams seats</a>
     <a class="button button-secondary door-button" href={CALL_PATH}>Book a one-hour call</a>
     <p class="terms">Want to talk it through first? A one-hour call with me is {CALL_RATE}. <a href={CALL_PATH}>See what we cover</a>.</p>
     <p class="terms">
-      {TEAMS_PRICE} per seat, per month. The three built templates are included. Use the Room and Run a Room are included too. Teams seats are not part of the five founding seats for AI the vL Way for Learners. Everything else is priced after we look at the job. I set up
-      billing with you by email.
+      {TEAMS_PRICE} per seat, per month. The three built templates are included. Use the Room and Run a Room are included too. Teams seats are not part of the five founding seats for AI the vL Way for Learners. Everything else is priced after we look at the job. Cancel any time by email; your next charge does not go through. If it is not for you, email me within {TEAMS_REFUND_DAYS} days of your first payment for a full refund of that payment. Questions before you buy? <a href={TEAMS_EMAIL_URL}>Email {CONTACT_EMAIL}</a>.
     </p>
     <p class="terms">Learning on your own? <a href="/edubaware/">See AI the vL Way for Learners</a>.</p>
   </div>
