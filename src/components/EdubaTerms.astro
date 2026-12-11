@@ -1,7 +1,7 @@
 ---
 import {
   CONTACT_EMAIL,
-  EDUBAWARE_INVITE_URL,
+  EDUBAWARE_CHECKOUT_URL,
   EDUBAWARE_PRICE,
   EDUBAWARE_REFUND_DAYS,
   OWNER_LOCATION,
@@ -10,10 +10,9 @@ import {
 } from '../consts';
 
 const steps = [
-  { title: 'Email me', line: `Send the word INVITE to ${CONTACT_EMAIL}.` },
-  { title: 'Get the payment link', line: 'I reply with a secure Stripe checkout link.' },
-  { title: 'Pay by card', line: `${EDUBAWARE_PRICE} per person, billed monthly.` },
-  { title: 'Get your invitation', line: 'I send the EdubaWare invitation to the email you used at checkout.' },
+  { title: 'Pay by card', line: `Get a founding seat on Stripe's secure checkout. ${EDUBAWARE_PRICE} per person, billed monthly.` },
+  { title: 'Get your invitation', line: 'I send the EdubaWare invitation to the email you used at checkout. Accept it to sign in.' },
+  { title: 'Start Foundations', line: 'Open your workspace and bring your weekly task.' },
 ];
 
 const limits = [
@@ -37,7 +36,7 @@ const limits = [
           ))
         }
       </ol>
-      <a class="button button-edubaware door-button invite" href={EDUBAWARE_INVITE_URL}>Ask for a founding seat</a>
+      <a class="button button-edubaware door-button invite" href={EDUBAWARE_CHECKOUT_URL}>Get a founding seat</a>
     </article>
     <article class="panel depth-box">
       <h2>Know this before you join</h2>
