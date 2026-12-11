@@ -23,6 +23,7 @@ export const EDUBAWARE_PRICE = '$97 USD';
 export const EDUBAWARE_PRICE_AMOUNT = '97';
 export const TEAMS_PRICE = '$30 USD';
 export const EDUBAWARE_REFUND_DAYS = 'seven';
+export const TEAMS_REFUND_DAYS = 'seven';
 export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;
 export const TEAMS_CHECKOUT_URL = 'https://buy.stripe.com/cNi00i3IAavm0aUdAQ8Vi00';

@@ -1,5 +1,5 @@
 ---
-import { CONTACT_EMAIL, TEAMS_PRICE, OWNER_NAME, TEAMS_CHECKOUT_URL, TEAMS_EMAIL_URL } from '../consts';
+import { CONTACT_EMAIL, TEAMS_PRICE, OWNER_NAME, TEAMS_CHECKOUT_URL, TEAMS_EMAIL_URL, TEAMS_REFUND_DAYS } from '../consts';
 ---
 
 <section class="container hero">
@@ -20,7 +20,7 @@ import { CONTACT_EMAIL, TEAMS_PRICE, OWNER_NAME, TEAMS_CHECKOUT_URL, TEAMS_EMAIL
     <p class="amount">{TEAMS_PRICE}</p>
     <p class="per">per seat, per month</p>
     <a class="button button-edubaware door-button" href={TEAMS_CHECKOUT_URL}>Buy Teams seats</a>
-    <p class="small">Secure checkout on Stripe. Choose how many seats. Questions first? <a href={TEAMS_EMAIL_URL}>Email {CONTACT_EMAIL}</a>.</p>
+    <p class="small">Secure checkout on Stripe. Choose how many seats. Cancel any time. Full refund within {TEAMS_REFUND_DAYS} days of your first payment. Questions first? <a href={TEAMS_EMAIL_URL}>Email {CONTACT_EMAIL}</a>.</p>
     <p class="small">One seat is one person. A template is the steps, rules and files for one kind of job. Custom setup and new templates are priced after we look at the job.</p>
   </aside>
   <p class="credit">
