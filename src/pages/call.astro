@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import ShopScene from '../components/ShopScene.astro';
+import CallScene from '../components/CallScene.astro';
 import {
   BOOK_CALL_URL,
   CALL_RATE,
@@ -42,10 +42,7 @@ const cover = [
       <p class="small">Email the word CALL to {CONTACT_EMAIL} to book it.</p>
     </header>
     <div class="scene">
-      <ShopScene
-        name="aibench"
-        alt="Jeff at a desk with a laptop and a board of folders, working with Bip and Bit."
-      />
+      <CallScene />
     </div>
     </div>
 
