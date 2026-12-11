@@ -4,8 +4,9 @@
 // Positions are in scene pixels (the aibench art is 160 by 100), so they line up with the art at any size.
 import ShopScene from './ShopScene.astro';
 
-// Sprite rows in /shop/cast-walk.png: 5 rows per character, Hank is character 4.
-const VISITOR_FIRST_ROW = 4 * 5;
+// Sprite rows in /shop/cast-walk.png: 5 rows per character. The visitor is Paige (character 1):
+// navy hair and a blue top, so she stays visible in front of the cognac desk. Hank's cognac cap disappeared there.
+const VISITOR_FIRST_ROW = 1 * 5;
 ---
 
 <div class="call-scene" data-call-scene data-visitor-row={VISITOR_FIRST_ROW}>
@@ -197,13 +198,13 @@ const VISITOR_FIRST_ROW = 4 * 5;
     animation: blink 0.36s steps(2) infinite;
   }
 
-  /* Hank, from the cast sheet: one sheet pixel per scene pixel, so he stands as tall as Jeff. */
+  /* Paige, from the cast sheet: one sheet pixel per scene pixel, so she stands as tall as Jeff. */
   .visitor {
     left: calc(var(--u) * 166);
     bottom: calc(var(--u) * 9);
     width: calc(var(--u) * 24);
     height: calc(var(--u) * 28);
-    background: var(--sheet) 0 calc(var(--u) * -28 * var(--row, 21)) / calc(var(--u) * 192) calc(var(--u) * 1120) no-repeat;
+    background: var(--sheet) 0 calc(var(--u) * -28 * var(--row, 6)) / calc(var(--u) * 192) calc(var(--u) * 1120) no-repeat;
     transform: translateZ(calc(var(--u) * 20));
     transition: left var(--walk-ms, 0ms) linear;
   }
@@ -383,7 +384,7 @@ const VISITOR_FIRST_ROW = 4 * 5;
     const visitor = root.querySelector<HTMLElement>('.visitor');
     const sayJeff = root.querySelector<HTMLElement>('.say-jeff');
     const sayVisitor = root.querySelector<HTMLElement>('.say-visitor');
-    const firstRow = Number(root.dataset.visitorRow ?? 20);
+    const firstRow = Number(root.dataset.visitorRow ?? 5);
     if (!visitor || !sayJeff || !sayVisitor) return;
 
     const say = (bubble: HTMLElement, line: string | null | undefined) => {
