@@ -1,0 +1,21 @@
+---
+// Stripe sends Learners buyers here after payment (plink after_completion, 2026-12-11).
+import Base from '../../layouts/Base.astro';
+import Welcome from '../../components/Welcome.astro';
+import { EDUBAWARE_REFUND_DAYS } from '../../consts';
+
+const steps = [
+  'I send your EdubaWare invitation to the email you used at checkout.',
+  'Accept the invitation and sign in. Your seat opens on Foundations.',
+  'Start Foundations, then build your own workflows one weekly task at a time.',
+];
+---
+
+<Base title="Welcome to AI the vL Way for Learners" description="What happens after you pay for a founding seat." noindex>
+  <Welcome
+    eyebrow="AI the vL Way for Learners"
+    lede="Your EdubaWare invitation comes from me, by email, to the address you used at checkout."
+    steps={steps}
+    refundLine={`Not for you? Email me within ${EDUBAWARE_REFUND_DAYS} days of your first payment for a full refund.`}
+  />
+</Base>
