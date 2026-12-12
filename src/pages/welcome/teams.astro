@@ -5,8 +5,8 @@ import Welcome from '../../components/Welcome.astro';
 import { TEAMS_REFUND_DAYS } from '../../consts';
 
 const steps = [
-  'I email you for each person\'s email address and the job that keeps getting lost.',
-  'I send each person an EdubaWare invitation.',
+  'I set up your company\'s EdubaWare org under the company name you gave at checkout.',
+  'I invite each person you listed. More people than fit at checkout? Email me the rest.',
   'Each person accepts the invitation, signs in, and your team starts on that one job.',
 ];
 ---
@@ -14,7 +14,7 @@ const steps = [
 <Base title="Welcome to AI the vL Way for Teams" description="What happens after you pay for team seats." noindex>
   <Welcome
     eyebrow="AI the vL Way for Teams"
-    lede="Each person on your team gets their own EdubaWare invitation from me, by email."
+    lede="Each person you listed gets their own EdubaWare invitation from me, by email."
     steps={steps}
     refundLine={`Not for you? Email me within ${TEAMS_REFUND_DAYS} days of your first payment for a full refund of that payment.`}
   />
