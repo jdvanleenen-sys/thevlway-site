@@ -6,6 +6,8 @@ const SITE = 'https://thevlway.com';
 const BLOG_DIR = new URL('./src/content/blog/', import.meta.url);
 // These 2 addresses only forward somewhere else, so search engines should not list them.
 const FORWARDING_PAGES = [`${SITE}/play/`, `${SITE}/4-files/`];
+// Thank-you pages buyers reach only after paying on Stripe; not for search.
+const PRIVATE_PAGES = [`${SITE}/welcome/learners/`, `${SITE}/welcome/teams/`];
 
 function frontmatterDate(text, field) {
   return text.match(new RegExp(`^${field}:\\s*['"]?(\\d{4}-\\d{2}-\\d{2})`, 'm'))?.[1];
@@ -25,7 +27,7 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (page) => !FORWARDING_PAGES.includes(page),
+      filter: (page) => !FORWARDING_PAGES.includes(page) && !PRIVATE_PAGES.includes(page),
       serialize: (item) => {
         const date = postDates.get(item.url);
         return date ? { ...item, lastmod: new Date(`${date}T00:00:00.000Z`).toISOString() } : item;

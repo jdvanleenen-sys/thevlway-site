@@ -23,6 +23,10 @@ export const EDUBAWARE_PRICE = '$97 USD';
 export const EDUBAWARE_PRICE_AMOUNT = '97';
 export const TEAMS_PRICE = '$30 USD';
 export const EDUBAWARE_REFUND_DAYS = 'seven';
+// Where buyers land after paying (Stripe after_completion redirect, 2026-12-11), and where they sign in.
+export const WELCOME_LEARNERS_PATH = '/welcome/learners/';
+export const WELCOME_TEAMS_PATH = '/welcome/teams/';
+export const EDUBAWARE_APP_URL = 'https://chat.eduba.io/';
 export const TEAMS_REFUND_DAYS = 'seven';
 export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;

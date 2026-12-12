@@ -1,0 +1,21 @@
+---
+// Stripe sends Teams buyers here after payment (plink after_completion, 2026-12-11).
+import Base from '../../layouts/Base.astro';
+import Welcome from '../../components/Welcome.astro';
+import { TEAMS_REFUND_DAYS } from '../../consts';
+
+const steps = [
+  'I email you for each person\'s email address and the job that keeps getting lost.',
+  'I send each person an EdubaWare invitation.',
+  'Each person accepts the invitation, signs in, and your team starts on that one job.',
+];
+---
+
+<Base title="Welcome to AI the vL Way for Teams" description="What happens after you pay for team seats." noindex>
+  <Welcome
+    eyebrow="AI the vL Way for Teams"
+    lede="Each person on your team gets their own EdubaWare invitation from me, by email."
+    steps={steps}
+    refundLine={`Not for you? Email me within ${TEAMS_REFUND_DAYS} days of your first payment for a full refund of that payment.`}
+  />
+</Base>

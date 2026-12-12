@@ -1,0 +1,100 @@
+---
+// The page a buyer lands on after paying on Stripe (Jeff, 2026-12-11). Shared by both seats.
+import { CONTACT_EMAIL, EDUBAWARE_APP_URL } from '../consts';
+
+interface Props {
+  eyebrow: string;
+  lede: string;
+  steps: string[];
+  refundLine: string;
+}
+
+const { eyebrow, lede, steps, refundLine } = Astro.props;
+---
+
+<div class="container welcome">
+  <header class="head">
+    <p class="eyebrow">{eyebrow}</p>
+    <h1>Thank you. Your payment went through.</h1>
+    <p class="lede">Stripe emails you a receipt. {lede} Here is what happens next.</p>
+  </header>
+
+  <ol class="steps">
+    {steps.map((step, index) => (
+      <li class="step depth-box">
+        <span class="number">{index + 1}</span>
+        <p>{step}</p>
+      </li>
+    ))}
+  </ol>
+
+  <section class="signin depth-box">
+    <h2>Already have your invitation?</h2>
+    <p>Accept it first, then sign in to EdubaWare with the same email.</p>
+    <a class="button button-edubaware door-button" href={EDUBAWARE_APP_URL}>Sign in to EdubaWare</a>
+  </section>
+
+  <p class="terms">
+    No invitation by the next working day? Check your spam folder, then{' '}
+    <a href={`mailto:${CONTACT_EMAIL}`}>email {CONTACT_EMAIL}</a>. {refundLine}
+  </p>
+</div>
+
+<style>
+  .welcome {
+    padding-top: var(--space-7);
+    padding-bottom: var(--space-7);
+  }
+
+  .head {
+    max-width: 42em;
+    margin-bottom: var(--space-6);
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+    margin: 0 0 var(--space-6);
+    padding: 0;
+    list-style: none;
+  }
+
+  .step {
+    min-width: 0;
+    padding: var(--space-4);
+    background: var(--white);
+    border: 2px solid var(--navy);
+    border-top: 6px solid var(--edubaware);
+  }
+
+  .number {
+    display: block;
+    margin-bottom: var(--space-2);
+    color: var(--edubaware);
+    font-size: 1.6rem;
+    font-weight: 700;
+  }
+
+  .step p {
+    margin: 0;
+  }
+
+  .signin {
+    max-width: 42em;
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    background: var(--white);
+    border: 2px solid var(--navy);
+  }
+
+  .terms {
+    max-width: 42em;
+  }
+
+  @media (max-width: 860px) {
+    .steps {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
