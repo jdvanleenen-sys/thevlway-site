@@ -75,6 +75,6 @@ It's tempting to switch everything on. I tried all of it, and for me it was just
 
 ## Get the one-page sheet
 
-The free "Pick your home page" sheet has the four layouts drawn out, what each section does, and the save rule on one page. It's linked from the video's post in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool.
+The free ["Pick your home page" sheet](/blog/customize-ai-workspace-home-page/pick-your-home-page.pdf) has the four layouts drawn out, what each section does, and the save rule on one page. It's also in my EdubaWare lessons in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool.
 
 *EdubaWare is in alpha, so your screen may look a little different from mine.*
