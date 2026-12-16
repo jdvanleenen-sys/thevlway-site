@@ -58,7 +58,7 @@ If you're in Alberta, your coverage follows the 1-2-5-10 rule: one year for labo
 
 ## Take the room
 
-The warranty room from the video is yours to take: [download the warranty weekly folder](/blog/ai-for-warranty-management/warranty-weekly-icm.zip). Our names and data are out, and the README says which parts to change for your own reports, people and province. It works in EdubaWare or any AI that reads files.
+The warranty room from the video is yours to take: [download the warranty weekly folder](/blog/ai-for-warranty-management/warranty-weekly-icm.zip). Our names and data are out, and the README says which parts to change for your own reports, people and province. It works in EdubaWare or any AI that reads files. It's also in my EdubaWare lessons in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool, with the video.
 
 It's built on the [ICM Principles by Jake Van Clief](https://arxiv.org/abs/2603.16021): folders and notes that show AI where to look. If you want the method itself, it's free in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool. For how the same room idea handles contracts, read [AI for construction contracts](/blog/ai-for-construction-contracts/).
 
