@@ -66,6 +66,8 @@ The screens in the video are a dry run on a real package, with names and prices 
 
 Pick the one job your team passes back and forth by email. Write down who works on it and what a person checks before it moves on. That list is your first room.
 
+For the same idea on a weekly job, see how we use [AI for warranty management](/blog/ai-for-warranty-management/): six reports in, one board out.
+
 Want help with this? See the [two ways to start](#start) below.
 
 I'm in Your Corner. Now, Go Own It.
