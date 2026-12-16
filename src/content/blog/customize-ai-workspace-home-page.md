@@ -4,11 +4,13 @@ description: 'How to customize your AI workspace home page in EdubaWare: four st
 seoTitle: 'Customize Your AI Workspace Home Page: 4 Layouts, 1 Save'
 seoDescription: 'How to customize your AI workspace home page in five steps: pick a layout, turn sections on or off, and press save. I tried all four layouts and kept one.'
 pubDate: 2026-12-15
+youtubeId: 'rPI5OF0BDh0'
+videoUploadDate: 2026-12-15
 keyword: 'customize ai workspace home page'
-draft: true
+draft: false
 ---
 
-*This is the post behind EdubaWare Quick Lesson 04, cut from my own screen recording. You watch me try every home page layout, then turn almost all of it back off.*
+*This is the 11:24 video behind the post: EdubaWare Quick Lesson 04, cut from my own screen recording. You watch me try every home page layout, then turn almost all of it back off.*
 
 To customize your AI workspace home page in EdubaWare, go to Manage, then the Landing tab. Pick a starting layout, turn each section on or off, choose how each one shows, and press SAVE LANDING. Nothing changes on the home page until you press it. I found that out the first time.
 
