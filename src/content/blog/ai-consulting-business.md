@@ -5,7 +5,7 @@ seoTitle: 'AI Consulting Business: Sell a Done-for-You AI Office'
 seoDescription: 'Start an AI consulting business for small businesses: build their AI office, sell a fixed-price pilot (discover, build and test, deliver), then charge monthly.'
 pubDate: 2026-12-17
 keyword: 'ai consulting business'
-draft: true
+draft: false
 ---
 
 *This is the post behind idea two of my ten business ideas for EdubaWare: the done-for-you AI office. The video is my own screen recording; a few lines I said on tape weren't true, and I cut them.*
