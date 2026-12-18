@@ -4,11 +4,13 @@ description: 'The done-for-you AI office: you set up a small business''s AI offi
 seoTitle: 'AI Consulting Business: Sell a Done-for-You AI Office'
 seoDescription: 'Start an AI consulting business for small businesses: build their AI office, sell a fixed-price pilot (discover, build and test, deliver), then charge monthly.'
 pubDate: 2026-12-17
+youtubeId: 'Lyv02QiWlzQ'
+videoUploadDate: 2026-12-17
 keyword: 'ai consulting business'
 draft: false
 ---
 
-*This is the post behind idea two of my ten business ideas for EdubaWare: the done-for-you AI office. The video is my own screen recording; a few lines I said on tape weren't true, and I cut them.*
+*This is the 9:31 video behind the post: idea two of my ten business ideas for EdubaWare, the done-for-you AI office. It's my own screen recording; a few lines I said on tape weren't true, and I cut them.*
 
 Most small business owners know AI could help. They don't have time to set it up, they don't want to learn it from scratch, and they don't want the hassle. They just want something that runs. So you set it up for them, and you get paid to keep it running.
 
