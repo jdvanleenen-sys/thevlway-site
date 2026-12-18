@@ -38,7 +38,7 @@ Steps one to three are the pilot, at a fixed price, so the owner knows the cost 
 
 After the pilot, you charge a monthly fee for each seat, on top of the EdubaWare plan. You keep the seats running, fix what breaks, and update the template.
 
-On the day I recorded, EdubaWare's sign-up screen showed the Base plan at $49 a month with five seats, and more seats at $10 each; every plan starts with fourteen days free. The example in the video: ten people at $30 a seat is $300, and you charge the owner $349 a month. Check the sign-up screen for today's prices before you quote anyone.
+On the day I recorded, EdubaWare's sign-up screen showed the Base plan at $49 a month with five seats, and more seats at $10 a month each; every plan starts with fourteen days free. The example in the video: ten people at $30 a seat is $300, and you charge the owner $349 a month. Check the sign-up screen for today's prices before you quote anyone.
 
 ## Why EdubaWare suits it
 
