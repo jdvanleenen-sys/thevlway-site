@@ -5,7 +5,7 @@ seoTitle: 'Cohort Based Course: One AI Workspace per Learner'
 seoDescription: 'Run a cohort based course with AI: one lesson template, one workspace per learner, a teacher workspace that tracks the end date, and a seat per learner.'
 pubDate: 2026-12-18
 keyword: 'cohort based course'
-draft: true
+draft: false
 ---
 
 *This is the 12:28 video behind the post: idea one of my ten business ideas for EdubaWare, the cohort course. It's my own screen recording; one line I said on tape wasn't backed, and I cut it.*
