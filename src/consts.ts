@@ -28,6 +28,8 @@ export const WELCOME_LEARNERS_PATH = '/welcome/learners/';
 export const WELCOME_TEAMS_PATH = '/welcome/teams/';
 export const EDUBAWARE_APP_URL = 'https://chat.eduba.io/';
 export const TEAMS_REFUND_DAYS = 'seven';
+// Stripe customer portal (config bpc_1UoUriAqiCS2bF1srMyZx5oc, live 2026-12-19): card, invoices, cancel; Teams can change seat count.
+export const BILLING_PORTAL_URL = 'https://billing.stripe.com/p/login/cNi00i3IAavm0aUdAQ8Vi00';
 export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;
 export const TEAMS_CHECKOUT_URL = 'https://buy.stripe.com/cNi00i3IAavm0aUdAQ8Vi00';

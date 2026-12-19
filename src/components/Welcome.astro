@@ -1,6 +1,6 @@
 ---
 // The page a buyer lands on after paying on Stripe (Jeff, 2026-12-11). Shared by both seats.
-import { CONTACT_EMAIL, EDUBAWARE_APP_URL } from '../consts';
+import { BILLING_PORTAL_URL, CONTACT_EMAIL, EDUBAWARE_APP_URL } from '../consts';
 
 interface Props {
   eyebrow: string;
@@ -37,6 +37,10 @@ const { eyebrow, lede, steps, refundLine } = Astro.props;
   <p class="terms">
     No invitation by the next working day? Check your spam folder, then{' '}
     <a href={`mailto:${CONTACT_EMAIL}`}>email {CONTACT_EMAIL}</a>. {refundLine}
+  </p>
+  <p class="terms">
+    To update your card, get an invoice or cancel, sign in to the{' '}
+    <a href={BILLING_PORTAL_URL}>billing page</a> with the email you paid with.
   </p>
 </div>
 
