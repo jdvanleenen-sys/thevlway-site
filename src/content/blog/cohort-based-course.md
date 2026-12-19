@@ -1,5 +1,5 @@
 ---
-title: 'How to Run a Cohort Course: One AI Workspace per Learner'
+title: 'How to Get Paid Teaching a Cohort Course With AI'
 description: 'The cohort course: build the lesson once as a template, open one EdubaWare workspace per learner, link them to a teacher workspace, and sell each a seat.'
 seoTitle: 'Cohort Based Course: One AI Workspace per Learner'
 seoDescription: 'Run a cohort based course with AI: one lesson template, one workspace per learner, a teacher workspace that tracks the end date, and a seat per learner.'
