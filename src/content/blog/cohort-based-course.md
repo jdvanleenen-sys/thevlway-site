@@ -4,6 +4,8 @@ description: 'The cohort course: build the lesson once as a template, open one E
 seoTitle: 'Cohort Based Course: One AI Workspace per Learner'
 seoDescription: 'Run a cohort based course with AI: one lesson template, one workspace per learner, a teacher workspace that tracks the end date, and a seat per learner.'
 pubDate: 2026-12-18
+youtubeId: 'c4e2Bw1BDpM'
+videoUploadDate: 2026-12-18
 keyword: 'cohort based course'
 draft: false
 ---
