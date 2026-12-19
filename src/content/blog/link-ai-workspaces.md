@@ -8,7 +8,7 @@ keyword: 'link ai workspaces'
 draft: true
 ---
 
-*This is the video behind the post: EdubaWare Quick Lesson 06, cut from a call with John, who agreed to be in it. You watch me link two workspaces, ask the AI to read across, and then try it the other way.*
+*This is the video behind the post: EdubaWare Quick Lesson 06, cut from a call with Jon, who agreed to be in it. You watch me link two workspaces, ask the AI to read across, and then try it the other way.*
 
 A link lets the AI in one workspace read another. It reads one way: from the workspace where you set the link. In our test, Sample A read Sample B after the link, and Sample B could not read Sample A.
 
