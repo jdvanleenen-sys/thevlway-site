@@ -38,5 +38,6 @@ month, Teams is $30 USD per seat a month (Jeff, 2026-11-24).
 
 ## Names and prices come from the build
 Leg names, prices and what is never said live in `C:\GitHub\ai-the-vl-way\_shared\facts.md`. `src/consts.ts` mirrors it;
-change facts.md first. Leg 1 is **AI the vL Way for Learners** (said in full once per page, then Learners),
+change facts.md first, then run `npm run check:prices` (compares consts.ts with facts.md, and with live
+Stripe when `STRIPE_READ_KEY` holds a restricted read-only key in the environment; never in a file). Leg 1 is **AI the vL Way for Learners** (said in full once per page, then Learners),
 Leg 2 is **AI the vL Way for Teams** (Jeff, 2026-11-29). The `/edubaware/` URL stays.
