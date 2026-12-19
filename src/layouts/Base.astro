@@ -9,8 +9,7 @@ import {
   OWNER_NAME,
   SITE_DESCRIPTION,
   SITE_NAME,
-  YOUTUBE_URL,
-} from '../consts';
+  YOUTUBE_URL, CF_ANALYTICS_TOKEN } from '../consts';
 import {
   buildPageTitle,
   DEFAULT_SHARE_ALT,
@@ -131,6 +130,14 @@ const entityGraph = {
       rel="stylesheet"
     />
     <script type="application/ld+json" set:html={serializeSchema(entityGraph)} />
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: CF_ANALYTICS_TOKEN })}
+      ></script>
+    )}
   </head>
   <body>
     <header class="site-header">
