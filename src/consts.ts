@@ -9,6 +9,8 @@ export const YOUTUBE_URL = 'https://www.youtube.com/@thevLway';
 export const ROBO_INTERN_URL = 'https://claude.ai/code/artifact/52eee8c6-a5c2-401c-a2a0-8630848288ef';
 
 export const CONTACT_EMAIL = 'contact@thevlway.com';
+// Cloudflare Web Analytics beacon for thevlway.com (cookieless; site added 2026-12-19). Public by design: it ships in every page.
+export const CF_ANALYTICS_TOKEN = 'bb3a0a68260e4be4adaa604a7691108a';
 // Stripe payment links on Jeff's Stripe account "AI the vL Way - Edubaware" (checked live 2026-12-11).
 export const EDUBAWARE_CHECKOUT_URL = 'https://buy.stripe.com/00w8wO1AsdHyf5O9kA8Vi01';
 export const EDUBAWARE_FOUNDING_SEATS = 'five';
