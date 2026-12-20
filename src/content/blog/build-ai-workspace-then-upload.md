@@ -4,9 +4,10 @@ description: 'Build your AI workspace on your own computer, test it, then upload
 seoTitle: 'Build Your AI Workspace Outside, Then Upload It to EdubaWare'
 seoDescription: 'Why I build AI workspaces in VS Code, test them, then upload one zip to EdubaWare. The four steps, the three ways in, and a free starter workspace.'
 pubDate: 2026-12-20
+youtubeId: 'HYYjloaWqRc'
 videoUploadDate: 2026-12-20
 keyword: 'build an ai workspace'
-draft: true
+draft: false
 ---
 
 *This is the 5:48 video behind the post: EdubaWare Quick Lesson 07, cut from a call with Jon, a member of my community. He asked a good question: can EdubaWare build my workspace from my answers?*
