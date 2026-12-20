@@ -69,4 +69,6 @@ The free [workspace, workbench, chat map](/blog/ai-workspace-workbench-chat/work
 
 Last time I set up my home page: [how to customize your AI workspace home page](/blog/customize-ai-workspace-home-page/).
 
+Then see a whole team in one room, on a real call: [AI workspace for teams](/blog/ai-workspace-for-teams/).
+
 *EdubaWare is in alpha, so your screen may look a little different from mine.*
