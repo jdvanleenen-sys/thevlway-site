@@ -55,4 +55,6 @@ The free [follow cheat sheet](/blog/guide-someones-screen/rooms-follow-cheat-she
 
 Not sure where workbenches and chats live yet? Start with [workspace, workbench or chat](/blog/ai-workspace-workbench-chat/).
 
+Want to see what a team builds in one hour in one room? Watch the full session: [AI workspace for teams](/blog/ai-workspace-for-teams/).
+
 *EdubaWare is in alpha, so your screen may look a little different from mine.*

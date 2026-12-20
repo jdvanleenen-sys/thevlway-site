@@ -4,13 +4,15 @@ description: 'An AI workspace for teams, on a real call: one room, workspaces a 
 seoTitle: 'AI Workspace for Teams: One Real Hour in EdubaWare'
 seoDescription: 'What an AI workspace for teams looks like on a real call. One room, linked workspaces a teacher can read, and a website taken through seven versions live.'
 pubDate: 2026-12-19
+youtubeId: 'ORnuefwfBJo'
+videoUploadDate: 2026-12-20
 keyword: 'ai workspace for teams'
 draft: false
 ---
 
 An AI workspace for teams is one place where everyone works with the same AI, on the same files, at the same time. This is what it looked like on a real one-hour call with John in EdubaWare. We got into one room. We linked workspaces so a teacher could read every student. Then we rebuilt a small business website, one version after another, while we both watched.
 
-The video of this session goes up Sunday, December 20 at 4:00 p.m. Mountain.
+The video of this session is above: the one-hour call, cut to nineteen minutes.
 
 [EdubaWare](/edubaware/) is a website for sharing folders with AI. EdubaWare was created by Jake Van Clief, David McDermott and Matthew Creamer.
 
