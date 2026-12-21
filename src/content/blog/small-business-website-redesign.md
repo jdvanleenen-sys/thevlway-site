@@ -6,6 +6,8 @@ seoDescription: 'A small business website redesign with AI: facts from the old s
 pubDate: 2026-12-21
 keyword: 'small business website redesign'
 draft: false
+youtubeId: '-emi1QfYtEY'
+videoUploadDate: 2026-12-21
 ---
 
 *This is the video behind the post: idea three of my ten business ideas for EdubaWare, the website rebuild. It's my own screen recording. Three things I said on tape weren't true, so I cut them, and the cards say what really happened.*
