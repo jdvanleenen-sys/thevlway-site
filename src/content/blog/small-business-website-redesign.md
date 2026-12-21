@@ -5,7 +5,7 @@ seoTitle: 'Small Business Website Redesign With AI, Done With the Owner'
 seoDescription: 'A small business website redesign with AI: facts from the old site, a brand guide from its code, a rebuilt page, and the owner''s changes in rounds you count.'
 pubDate: 2026-12-21
 keyword: 'small business website redesign'
-draft: true
+draft: false
 ---
 
 *This is the video behind the post: idea three of my ten business ideas for EdubaWare, the website rebuild. It's my own screen recording. Three things I said on tape weren't true, so I cut them, and the cards say what really happened.*
