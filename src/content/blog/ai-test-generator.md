@@ -5,6 +5,8 @@ seoTitle: 'AI Test Generator: Two Versions of One Test'
 seoDescription: 'An AI test generator that starts from your own test. See two versions made, checked and approved by the teacher, and what a copied paper would score.'
 pubDate: 2026-12-22
 keyword: 'ai test generator'
+youtubeId: 'v8nbkozywUk'
+videoUploadDate: 2026-12-22
 draft: false
 ---
 
