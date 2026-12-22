@@ -5,7 +5,7 @@ seoTitle: 'AI Test Generator: Two Versions of One Test'
 seoDescription: 'An AI test generator that starts from your own test. See two versions made, checked and approved by the teacher, and what a copied paper would score.'
 pubDate: 2026-12-22
 keyword: 'ai test generator'
-draft: true
+draft: false
 ---
 
 Most AI test generators start from nothing. You type a topic, and out come questions you've never seen. This one starts from a test the teacher already trusts, and makes two versions of it.
