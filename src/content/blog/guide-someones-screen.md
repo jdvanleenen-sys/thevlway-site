@@ -40,9 +40,9 @@ Click Return to my spot. You go back to your own workspace.
 
 Click Leave room. You're each on your own again.
 
-## Next time, follow again
+## Ran out of time? Stop and go back
 
-Ran out of time? Stop following and go back to your day. When you meet again, click Follow again and you land where the leader is.
+Ran out of time? Stop following and go back to your day. A correction: the video says that next time, clicking Follow lands you where the leader is. We showed Follow again inside one session. We haven't tested it on a later day yet.
 
 ## Two things to know before you follow someone
 
