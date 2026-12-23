@@ -1,5 +1,6 @@
 ---
 import {
+  BILLING_PORTAL_URL,
   CONTACT_EMAIL,
   EDUBAWARE_CHECKOUT_URL,
   EDUBAWARE_PRICE,
@@ -61,7 +62,8 @@ const limits = [
     <article class="panel depth-box">
       <h2 id="refunds">Cancellations and refunds</h2>
       <p>
-        To cancel, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Your next charge
+        To cancel, sign in to the <a href={BILLING_PORTAL_URL}>billing page</a> with the email you paid
+        with, or email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Your next charge
         stops and you keep access until the end of the month you paid for. Download your files before your access ends.
       </p>
       <p>

@@ -9,6 +9,8 @@ export const YOUTUBE_URL = 'https://www.youtube.com/@thevLway';
 export const ROBO_INTERN_URL = 'https://claude.ai/code/artifact/52eee8c6-a5c2-401c-a2a0-8630848288ef';
 
 export const CONTACT_EMAIL = 'contact@thevlway.com';
+// Cloudflare Web Analytics beacon for thevlway.com (cookieless; site added 2026-12-19). Public by design: it ships in every page.
+export const CF_ANALYTICS_TOKEN = 'bb3a0a68260e4be4adaa604a7691108a';
 // Stripe payment links on Jeff's Stripe account "AI the vL Way - Edubaware" (checked live 2026-12-11).
 export const EDUBAWARE_CHECKOUT_URL = 'https://buy.stripe.com/00w8wO1AsdHyf5O9kA8Vi01';
 export const EDUBAWARE_FOUNDING_SEATS = 'five';
@@ -28,6 +30,8 @@ export const WELCOME_LEARNERS_PATH = '/welcome/learners/';
 export const WELCOME_TEAMS_PATH = '/welcome/teams/';
 export const EDUBAWARE_APP_URL = 'https://chat.eduba.io/';
 export const TEAMS_REFUND_DAYS = 'seven';
+// Stripe customer portal (config bpc_1UoUriAqiCS2bF1srMyZx5oc, live 2026-12-19): card, invoices, cancel; Teams can change seat count.
+export const BILLING_PORTAL_URL = 'https://billing.stripe.com/p/login/cNi00i3IAavm0aUdAQ8Vi00';
 export const TEAMS_PATH = '/teams/';
 export const TEAMS_EMAIL_URL = `mailto:${CONTACT_EMAIL}?subject=TEAMS`;
 export const TEAMS_CHECKOUT_URL = 'https://buy.stripe.com/cNi00i3IAavm0aUdAQ8Vi00';
