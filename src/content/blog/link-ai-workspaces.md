@@ -3,12 +3,14 @@ title: 'Can One AI Workspace Read Another? Linking Workspaces in EdubaWare'
 description: 'How to link two EdubaWare workspaces so the AI in one can read the other, and why the link only reads one way: from the workspace where you set it.'
 seoTitle: 'Link AI Workspaces: Which Way Does the Link Read?'
 seoDescription: 'Link two AI workspaces in EdubaWare so one can read the other. Three steps, and the test that shows the link reads one way only.'
-pubDate: 2026-12-18
+pubDate: 2026-12-19
+youtubeId: '3n_PJcVbVB8'
+videoUploadDate: 2026-12-19
 keyword: 'link ai workspaces'
-draft: true
+draft: false
 ---
 
-*This is the video behind the post: EdubaWare Quick Lesson 06, cut from a call with Jon, who agreed to be in it. You watch me link two workspaces, ask the AI to read across, and then try it the other way.*
+*This is the 10:05 video behind the post: EdubaWare Quick Lesson 06, cut from a call with Jon, who agreed to be in it. You watch me link two workspaces, ask the AI to read across, and then try it the other way.*
 
 A link lets the AI in one workspace read another. It reads one way: from the workspace where you set the link. In our test, Sample A read Sample B after the link, and Sample B could not read Sample A.
 
@@ -40,9 +42,9 @@ Now go to the other workspace and ask the same thing the other way round. Sample
 
 So the link reads one way. We did not try linking Sample B back to Sample A in the video.
 
-## Get the one-page sheet
+## Go further
 
-The free [which way does the link read sheet](/blog/link-ai-workspaces/which-way-does-the-link-read.pdf) has the three steps, the two workspaces drawn side by side, and what EdubaWare said, word for word, on one page. It's also in my EdubaWare lessons in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool.
+The one-page sheet for this lesson, with the three steps and what EdubaWare said word for word, is inside [AI the vL Way](/edubaware/), my school on EdubaWare. The lessons are also in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool.
 
 Last time: [workspace, workbench or chat, and what lives inside what](/blog/ai-workspace-workbench-chat/).
 
