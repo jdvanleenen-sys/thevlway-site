@@ -4,6 +4,8 @@ description: 'When two people make posts with their own AI, the posts drift apar
 seoTitle: 'AI Social Media Posts That Match: One Fix, One Rule'
 seoDescription: 'Two people, two AI chats, posts that do not match. See a real team turn one AI mistake into a shared rule, so the next post and the next person get it right.'
 pubDate: 2026-12-23
+youtubeId: 'WX6mUwwSUwQ'
+videoUploadDate: 2026-12-23
 keyword: 'ai social media posts'
 draft: false
 ---
