@@ -5,7 +5,7 @@ seoTitle: 'AI Social Media Posts That Match: One Fix, One Rule'
 seoDescription: 'Two people, two AI chats, posts that do not match. See a real team turn one AI mistake into a shared rule, so the next post and the next person get it right.'
 pubDate: 2026-12-23
 keyword: 'ai social media posts'
-draft: true
+draft: false
 ---
 
 AI social media posts drift when two people make them in two separate chats. Each person's AI has its own instructions, so the same brand comes out with a different feel. This is how my team fixed that, in a real test this week.
@@ -44,9 +44,9 @@ My teammate had already made good posts with another AI. So that AI wrote down h
 
 For the words under the picture, it asked for the price, the address and the bedrooms, and it said it won't invent any of it. A person on our team still reviews every post. This was a test, and we still have questions to answer.
 
-## Take the one-page sheet
+## Go further
 
-[Download Turn a fix into a rule](/blog/ai-social-media-posts/turn-a-fix-into-a-rule.pdf): the sentence to type, the three parts of a good rule, and five starter rules for posts.
+The one-page sheet for this use case, Turn a fix into a rule, with the sentence to type, the three parts of a good rule and five starter rules for posts, is inside [AI the vL Way](/edubaware/), my school on EdubaWare.
 
 It's built on the [ICM Principles by Jake Van Clief](https://arxiv.org/abs/2603.16021): folders and notes that show AI where to look. If you want the method itself, it's free in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool. For another real job in a shared workspace, read [AI for warranty management](/blog/ai-for-warranty-management/).
 
