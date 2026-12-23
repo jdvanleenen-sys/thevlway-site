@@ -28,7 +28,7 @@ Then it stopped. It couldn't find our brand guide, and it said it didn't want to
 
 The first Instagram draft cut off the right side of the house. I could have typed "fix this picture". Instead I typed: make sure that the house is not cropped unless we say so, and create a rule for this.
 
-It added rule 9 to the workspace's rules file, and remade both drafts with the whole house in them.
+It added the new rule to the workspace's rules file, and remade both drafts with the whole house in them.
 
 ![Rule 9 in the workspace's rules file: never crop the house](/blog/ai-social-media-posts/rule-9-never-crop-the-house.png)
 
