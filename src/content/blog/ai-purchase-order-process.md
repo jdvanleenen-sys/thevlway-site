@@ -3,7 +3,7 @@ title: 'An AI Purchase Order Process You Can Trust With Money'
 description: 'Two papers should match: the purchase order and what you measured. See a contractor check them with AI, where a person says yes and a script does the math.'
 seoTitle: 'AI Purchase Order Process: Check Every PO Against the Site'
 seoDescription: 'See a contractor check builder purchase orders against site measurements with AI. The AI reads, a person approves, and a script does every calculation.'
-pubDate: 2027-01-05
+pubDate: 2026-12-27
 keyword: 'ai purchase order process'
 draft: true
 ---
@@ -61,7 +61,7 @@ The same five steps could work anywhere two papers should match. We haven't buil
 
 ## Go further
 
-The one-page sheet for this use case, Find your two papers, is inside [AI the vL Way](/edubaware/), my school on EdubaWare.
+You can build your own workspace with a teacher in the same chat at [AI the vL Way](/edubaware/), my school on EdubaWare.
 
 It's built on the [ICM Principles by Jake Van Clief](https://arxiv.org/abs/2603.16021): folders and notes that show AI where to look. If you want the method itself, it's free in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool. For another real job in a shared workspace, read [AI for warranty management](/blog/ai-for-warranty-management/).
 
