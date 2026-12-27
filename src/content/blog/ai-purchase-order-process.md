@@ -4,6 +4,8 @@ description: 'Two papers should match: the purchase order and what you measured.
 seoTitle: 'AI Purchase Order Process: Check Every PO Against the Site'
 seoDescription: 'See a contractor check builder purchase orders against site measurements with AI. The AI reads, a person approves, and a script does every calculation.'
 pubDate: 2026-12-27
+youtubeId: 'UAKev60fBdk'
+videoUploadDate: 2026-12-27
 keyword: 'ai purchase order process'
 draft: false
 ---
