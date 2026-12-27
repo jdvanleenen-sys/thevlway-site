@@ -5,7 +5,7 @@ seoTitle: 'AI Purchase Order Process: Check Every PO Against the Site'
 seoDescription: 'See a contractor check builder purchase orders against site measurements with AI. The AI reads, a person approves, and a script does every calculation.'
 pubDate: 2026-12-27
 keyword: 'ai purchase order process'
-draft: true
+draft: false
 ---
 
 An AI purchase order process only works if you can trust it with money. So in this one, the AI doesn't do the math. The AI reads the papers, a person says yes, and a script does every calculation. This is a real contractor who works for home builders, on a live call with me.
