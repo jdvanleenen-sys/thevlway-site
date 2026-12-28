@@ -57,7 +57,7 @@ Manage, then Workspaces, has three tabs: Workspaces, Workbenches and Chats. Each
 
 ## Step 5: Settings decide who can open it
 
-Open a workspace's Settings to choose who gets in: Invite only, or Open to everyone. The cover is in Settings too, under Thumbnail.
+Open a workspace's Settings to choose who gets in: Invite only, or Open to everyone. The steps are in [who gets into a workspace](/blog/ai-workspace-permissions/). The cover is in Settings too, under Thumbnail.
 
 ## The test: open the workbench, land back in your chat
 

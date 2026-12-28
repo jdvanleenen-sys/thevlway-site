@@ -46,6 +46,6 @@ So the link reads one way. We did not try linking Sample B back to Sample A in t
 
 The one-page sheet for this lesson, with the three steps and what EdubaWare said word for word, is inside [AI the vL Way](/edubaware/), my school on EdubaWare. The lessons are also in [Clief Notes](https://www.skool.com/cliefnotes), a free AI community on Skool.
 
-Last time: [workspace, workbench or chat, and what lives inside what](/blog/ai-workspace-workbench-chat/).
+Last time: [workspace, workbench or chat, and what lives inside what](/blog/ai-workspace-workbench-chat/). To let a person in, not another workspace, see [who gets into a workspace](/blog/ai-workspace-permissions/).
 
 *EdubaWare is in alpha, so your screen may look a little different from mine.*
