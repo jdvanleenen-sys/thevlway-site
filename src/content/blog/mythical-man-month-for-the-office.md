@@ -4,6 +4,8 @@ description: 'Why one weekly report takes so many emails, what a 1975 book says 
 seoTitle: 'The Mythical Man-Month, Explained for Your Office'
 seoDescription: 'The Mythical Man-Month explains why one report takes so many emails. Count the lines between people, then put the work in one place your team shares.'
 pubDate: 2026-12-28
+youtubeId: 'sV0687KXXGU'
+videoUploadDate: 2026-12-28
 keyword: 'mythical man month'
 draft: false
 ---
@@ -11,6 +13,8 @@ draft: false
 The Mythical Man-Month is a book about why big software projects run late. Fred Brooks wrote it in 1975, after he managed a huge IBM project. One part of it also helps explain why your weekly report takes so many emails.
 
 If you are not technical, this is for you. Just grab a pencil.
+
+The video is above: about eight minutes. Some of it is my own voice from a call. The rest is read by an AI clone of my voice.
 
 [EdubaWare](/edubaware/) is a website where your team and the AI work in the same chat, on the same files. EdubaWare was created by Jake Van Clief, David McDermott and Matthew Creamer.
 
