@@ -5,7 +5,7 @@ seoTitle: 'How to Get Paid for What You Already Know'
 seoDescription: 'Sell your knowledge online without another course. Put your lessons in one workspace, let customers ask in plain words, and charge monthly for the right answer on their job.'
 pubDate: 2027-01-01
 keyword: 'sell your knowledge online'
-draft: true
+draft: false
 ---
 
 You answer the same questions for free, one person at a time, and your videos sit unwatched. I have made over forty long videos myself. Nobody watches all of them, and nobody should have to.
