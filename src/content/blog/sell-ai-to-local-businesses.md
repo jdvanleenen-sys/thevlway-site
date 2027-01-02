@@ -5,7 +5,7 @@ seoTitle: 'How to Sell AI to Local Businesses: Build It Once'
 seoDescription: 'How to sell AI to local businesses without starting over: build one office with the steps written down, give each company its own copy, charge monthly.'
 pubDate: 2027-01-01
 keyword: 'sell ai to local businesses'
-draft: true
+draft: false
 ---
 
 To sell AI to local businesses, don't sell them AI. Sell them an office that already works. Build it once, with the steps for each job written down. Give each company its own copy. The owner fills in their own name, prices and rules, and pays for each seat, every month.
