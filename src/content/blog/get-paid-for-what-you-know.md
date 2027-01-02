@@ -1,8 +1,8 @@
 ---
 title: 'How to Get Paid for What You Already Know'
-description: 'Turn the lessons you already have into one workspace your customers pay for every month: the right lesson, used on their own job, and you brought in when the lessons run out.'
+description: 'Turn the lessons you already have into one workspace customers pay for monthly: the right lesson, used on their job, and you when the lessons run out.'
 seoTitle: 'How to Get Paid for What You Already Know'
-seoDescription: 'Sell your knowledge online without another course. Put your lessons in one workspace, let customers ask in plain words, and charge monthly for the right answer on their job.'
+seoDescription: 'Sell your knowledge online without another course: one workspace where customers ask, get the right lesson on their job, and pay monthly.'
 pubDate: 2027-01-01
 keyword: 'sell your knowledge online'
 draft: false
