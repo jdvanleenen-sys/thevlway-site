@@ -46,7 +46,7 @@ On the day I recorded, EdubaWare's sign-up screen showed the Base plan at $49 a 
 
 - You can upload new versions of a template and choose which one is live, so a fix reaches everyone.
 - You can fix things remotely, without driving to the client.
-- Once you've built a template for one business, you can adjust it and set it up for the next.
+- Once you've built a template for one business, you can adjust it and set it up for the next. If you'd rather sell the same office to many businesses, see [how to sell AI to local businesses](/blog/sell-ai-to-local-businesses/).
 - Everyone works in shared workspaces, from the same files, instead of each person alone in their own AI chat.
 
 ## The risks
