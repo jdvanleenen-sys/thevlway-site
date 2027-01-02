@@ -4,6 +4,8 @@ description: 'Turn the lessons you already have into one workspace customers pay
 seoTitle: 'How to Get Paid for What You Already Know'
 seoDescription: 'Sell your knowledge online without another course: one workspace where customers ask, get the right lesson on their job, and pay monthly.'
 pubDate: 2027-01-01
+youtubeId: 'DKhmPTGxxW0'
+videoUploadDate: 2027-01-01
 keyword: 'sell your knowledge online'
 draft: false
 ---
